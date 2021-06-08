@@ -1,0 +1,7 @@
+VGV does not boot correctly,boot
+VGV swerving left & right while in automatic mode,swerve
+VGV continually pauses during automatic mode (stop and go behavior),stopgo
+"VGV ""stuttering"" during travel",stutter
+"Gp8 Steering feels ""stiff""",stiffsteeringgp8
+VGV will not proceed through intersections,wifi
+VGV will not respond to remote call switches,wifi
