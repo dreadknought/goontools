@@ -1,0 +1,10 @@
+FROM ubuntu:20.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -qyy \
+    npm>=6.14.4+ds-1ubuntu2
+
+ENTRYPOINT npm install && npm audit fix && npm build
