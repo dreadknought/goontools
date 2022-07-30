@@ -1,0 +1,5 @@
+#!/bin/bash
+
+set SCRIPT_PATH=%cd%
+
+docker run --rm -it -v "%SCRIPT_PATH%/../src/frontend":/app -p 8000:8000 --entrypoint python python:3.9-slim-bullseye -m http.server --directory /app/dist 8000
