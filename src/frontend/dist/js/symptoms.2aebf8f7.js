@@ -1,2 +1,0 @@
-(window["webpackJsonp"]=window["webpackJsonp"]||[]).push([["symptoms"],{c86f:function(e,t,s){"use strict";s.r(t);var n=function(){var e=this,t=e.$createElement,s=e._self._c||t;return s("span",[s("h1",[e._v("Symptoms Placeholder")]),s("h2",[e._v(e._s(e.$route.params.symptom))])])},o=[],c={created:function(){this.$store.commit("hideFilterInput")}},r=c,a=s("2877"),p=Object(a["a"])(r,n,o,!1,null,"3230ee2c",null);t["default"]=p.exports}}]);
-//# sourceMappingURL=symptoms.2aebf8f7.js.map
