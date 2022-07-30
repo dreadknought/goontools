@@ -10,7 +10,7 @@
   "dependencies": {
     "@babel/polyfill": "^7.0.0-rc.1",
     "@statnett/vue-plotly": "^0.3.2",
-    "axios": "^0.21.1",
+    "axios": "^0.21.4",
     "bubleify": "^2.0.0",
     "core-js": "^2.6.5",
     "es6-promise": "^4.2.6",
