@@ -63,15 +63,15 @@ export default {
 </script>
 
 <style>
-.seegridPath {
+.acmeroboPath {
     stroke: blue;
 }
 
-.seegridStation {
+.acmeroboStation {
     fill: green;
 }
 
-.seegridEvent {
+.acmeroboEvent {
     fill: red;
 }
 </style>

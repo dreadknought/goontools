@@ -39,7 +39,7 @@ export default {
             */
 
             let doc = this.svgDocument;
-            let circles = doc.getElementsByClassName('seegridDataPoint');
+            let circles = doc.getElementsByClassName('acmeroboDataPoint');
             if (circles) {
                 for (let ii = 0; ii < circles.length; ii++) {
                     let segment = circles[ii].getAttribute('data-segment_uuid');
@@ -96,12 +96,12 @@ export default {
                 doc.getElementById('path_stroke_width').getAttribute('value')
             );
 
-            let circles = doc.getElementsByClassName('seegridDataPoint');
+            let circles = doc.getElementsByClassName('acmeroboDataPoint');
             for (let ii = 0; ii < circles.length; ii++) {
                 circles[ii].setAttribute('r', '' + radius * zoomFactor);
             }
 
-            let paths = doc.getElementsByClassName('seegridPath');
+            let paths = doc.getElementsByClassName('acmeroboPath');
             for (let ii = 0; ii < paths.length; ii++) {
                 paths[ii].setAttribute(
                     'stroke-width',
