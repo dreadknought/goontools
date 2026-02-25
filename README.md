@@ -3,6 +3,14 @@
 GoonTools is a tool used to pull data from robots running around a facility and aggregate
 it onto the facility map.  It can also graph error rates per robot.
 
+## TL;DR
+
+GoonTools is a local Docker-hosted web app for visualizing robot activity on a facility map and analyzing error events over time.
+
+It includes map views for events, obstructions, and Wi-Fi quality, plus filtering and charting tools to help you spot patterns by robot, event code, and date range.
+
+Build with `build.sh` (or `build.bat`) and serve with `serve.sh` (or `serve.bat`). If you are running in WSL and `localhost` does not work, use `127.0.0.1:8000`.
+
 # Requirements
 
 Docker is required to build and run the local server.  You need permissions to run docker
@@ -21,7 +29,7 @@ Run `build.bat` in the `ops` directory.
 ## Linux and Mac
 To serve the built application under Linux and Mac, run `serve.sh` in the `ops` directory.
 Mac serving has not been tested, but it should work.  Open a browser and navigate to
-`localhost:8000` in the address bar to view the web application.
+`127.0.0.1:8000` in the address bar to view the web application.
 
 ## Windows
 To serve the built application under Windows, run `serve.bat` in the `ops` directory.
